@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Manual Book - JELAJAHI Katalog Wisata</title>
+<style>
+@page{size:A4;margin:3cm 3cm 3cm 4cm}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Times New Roman',Times,serif;font-size:12pt;line-height:1.8;color:#000;background:#fff;padding:3cm 3cm 3cm 4cm}
+h1{font-size:16pt;text-align:center;font-weight:bold;margin-bottom:12pt}
+h2{font-size:14pt;font-weight:bold;margin:24pt 0 12pt;text-transform:uppercase}
+h3{font-size:12pt;font-weight:bold;margin:16pt 0 8pt}
+p{text-align:justify;margin-bottom:10pt;text-indent:1.27cm}
+.no-indent{text-indent:0}
+.center{text-align:center}
+.cover{page-break-after:always;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:90vh;text-align:center}
+.cover h1{font-size:18pt;margin:0}
+.cover .subtitle{font-size:14pt;margin:8pt 0}
+.cover .logo{font-size:60pt;margin:24pt 0;color:#0d6efd}
+.cover .info{margin-top:40pt;font-size:12pt;line-height:2}
+.page-break{page-break-before:always}
+table{width:100%;border-collapse:collapse;margin:12pt 0}
+table th,table td{border:1px solid #000;padding:6pt 10pt;text-align:left;font-size:11pt}
+table th{background:#f0f0f0;font-weight:bold}
+ol,ul{margin:8pt 0 12pt 1.27cm}
+li{margin-bottom:4pt;text-align:justify}
+.toc a{text-decoration:none;color:#000}
+.toc li{list-style:none;margin:6pt 0}
+.footer{text-align:center;font-size:10pt;color:#666;margin-top:40pt;border-top:1pt solid #ccc;padding-top:8pt}
+@media print{body{padding:0}.cover{min-height:100vh}}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+<p style="font-size:14pt;font-weight:bold;text-indent:0">UNIVERSITAS GUNADARMA</p>
+<p style="font-size:12pt;text-indent:0">FAKULTAS ILMU KOMPUTER DAN TEKNOLOGI INFORMASI</p>
+<p style="font-size:11pt;text-indent:0">PROGRAM STUDI SISTEM INFORMASI</p>
+<div class="logo">&#127961;</div>
+<h1>MANUAL BOOK<br>APLIKASI KATALOG WISATA<br>"JELAJAHI"</h1>
+<p class="subtitle" style="text-indent:0"><em>Ujian Praktikum Sistem Multimedia<br>Tahun Akademik 2025/2026</em></p>
+<div class="info">
+<p style="text-indent:0"><strong>Disusun oleh:</strong></p>
+<p style="text-indent:0">[Nama Mahasiswa]</p>
+<p style="text-indent:0">[NPM]</p>
+<p style="text-indent:0">[Kelas]</p>
+<br>
+<p style="text-indent:0"><strong>DEPOK</strong></p>
+<p style="text-indent:0"><strong>2026</strong></p>
+</div>
+</div>
+
+<!-- DAFTAR ISI -->
+<div class="page-break">
+<h1>DAFTAR ISI</h1>
+<ul class="toc" style="margin-left:0">
+<li>HALAMAN JUDUL</li>
+<li>DAFTAR ISI</li>
+<li>BAB I &mdash; PENDAHULUAN
+  <ul class="toc"><li>1.1 Latar Belakang</li><li>1.2 Rumusan Masalah</li><li>1.3 Tujuan</li><li>1.4 Manfaat</li><li>1.5 Batasan Masalah</li></ul>
+</li>
+<li>BAB II &mdash; LANDASAN TEORI
+  <ul class="toc"><li>2.1 Sistem Multimedia</li><li>2.2 CodeIgniter 4</li><li>2.3 Arsitektur MVC</li><li>2.4 MySQL</li></ul>
+</li>
+<li>BAB III &mdash; IMPLEMENTASI SISTEM
+  <ul class="toc"><li>3.1 Kebutuhan Sistem</li><li>3.2 Struktur Database</li><li>3.3 Fitur Aplikasi</li><li>3.4 Screenshot Aplikasi</li></ul>
+</li>
+<li>BAB IV &mdash; PENGUJIAN</li>
+<li>BAB V &mdash; KESIMPULAN DAN SARAN
+  <ul class="toc"><li>5.1 Kesimpulan</li><li>5.2 Saran</li></ul>
+</li>
+<li>DAFTAR PUSTAKA</li>
+</ul>
+</div>
+
+<!-- BAB I -->
+<div class="page-break">
+<h1>BAB I<br>PENDAHULUAN</h1>
+
+<h2>1.1 Latar Belakang</h2>
+<p>Perkembangan teknologi informasi yang semakin pesat memberikan dampak signifikan terhadap berbagai sektor kehidupan, termasuk sektor pariwisata. Indonesia sebagai negara kepulauan terbesar di dunia memiliki kekayaan destinasi wisata yang sangat beragam, mulai dari wisata alam, budaya, hingga wisata sejarah. Namun, informasi mengenai destinasi-destinasi wisata tersebut seringkali tersebar dan tidak terkelola dengan baik dalam satu platform yang terintegrasi.</p>
+<p>Dalam mata kuliah Sistem Multimedia pada Program Studi Sistem Informasi Universitas Gunadarma, mahasiswa dituntut untuk mampu mengembangkan aplikasi berbasis web yang mengintegrasikan elemen-elemen multimedia seperti teks, gambar, dan interaksi pengguna. Hal ini sejalan dengan kebutuhan akan sistem informasi pariwisata yang dapat menyajikan data destinasi wisata secara visual dan informatif.</p>
+<p>Berdasarkan latar belakang tersebut, dikembangkanlah aplikasi <strong>"JELAJAHI"</strong> &mdash; sebuah katalog destinasi wisata Indonesia berbasis web yang dibangun menggunakan framework CodeIgniter 4. Aplikasi ini menerapkan konsep CRUD (Create, Read, Update, Delete) dengan dukungan manajemen file multimedia (upload gambar) serta antarmuka pengguna yang modern dan responsif.</p>
+<p>Aplikasi JELAJAHI dirancang untuk menampilkan informasi destinasi wisata secara menarik dengan menggabungkan elemen visual berupa foto destinasi, deskripsi informatif, kategorisasi wisata, serta lokasi geografis. Desain antarmuka menggunakan tema gelap (dark mode) dengan efek 3D, animasi partikel, dan transisi halus yang mencerminkan penerapan konsep multimedia dalam pengembangan web.</p>
+
+<h2>1.2 Rumusan Masalah</h2>
+<p class="no-indent">Berdasarkan latar belakang yang telah diuraikan, rumusan masalah dalam pengembangan aplikasi ini adalah sebagai berikut:</p>
+<ol>
+<li>Bagaimana merancang dan mengimplementasikan aplikasi katalog wisata berbasis web yang mendukung operasi CRUD secara lengkap?</li>
+<li>Bagaimana mengintegrasikan elemen multimedia (gambar destinasi) ke dalam sistem pengelolaan data wisata?</li>
+<li>Bagaimana membangun antarmuka pengguna yang menarik, responsif, dan sesuai dengan prinsip-prinsip desain modern berbasis multimedia?</li>
+<li>Bagaimana menerapkan arsitektur MVC (Model-View-Controller) menggunakan framework CodeIgniter 4 untuk membangun aplikasi web yang terstruktur?</li>
+</ol>
+
+<h2>1.3 Tujuan</h2>
+<p class="no-indent">Tujuan dari pengembangan aplikasi JELAJAHI adalah:</p>
+<ol>
+<li>Mengembangkan aplikasi web katalog destinasi wisata Indonesia yang fungsional dengan fitur CRUD lengkap.</li>
+<li>Menerapkan konsep sistem multimedia dalam pengembangan aplikasi web, khususnya dalam pengelolaan konten gambar dan desain antarmuka interaktif.</li>
+<li>Mengimplementasikan framework CodeIgniter 4 dengan arsitektur MVC untuk menghasilkan kode yang terstruktur, modular, dan mudah dipelihara.</li>
+<li>Membangun antarmuka pengguna (UI) yang modern dengan efek visual 3D, animasi, dan tema gelap yang profesional.</li>
+<li>Memenuhi capaian pembelajaran mata kuliah Sistem Multimedia pada Program Studi Sistem Informasi Universitas Gunadarma tahun akademik 2025/2026.</li>
+</ol>
+
+<h2>1.4 Manfaat</h2>
+<p class="no-indent">Manfaat yang diharapkan dari pengembangan aplikasi ini meliputi:</p>
+<ol>
+<li><strong>Bagi Mahasiswa:</strong> Meningkatkan pemahaman dan keterampilan dalam pengembangan aplikasi web berbasis multimedia menggunakan framework modern.</li>
+<li><strong>Bagi Pengguna:</strong> Menyediakan platform digital untuk mengenal dan mengeksplorasi berbagai destinasi wisata Indonesia secara visual dan informatif.</li>
+<li><strong>Bagi Akademik:</strong> Menjadi referensi implementasi sistem CRUD berbasis multimedia yang dapat dikembangkan lebih lanjut.</li>
+</ol>
+
+<h2>1.5 Batasan Masalah</h2>
+<p class="no-indent">Batasan masalah dalam pengembangan aplikasi ini meliputi:</p>
+<ol>
+<li>Aplikasi dikembangkan sebagai aplikasi web berbasis server lokal (localhost) menggunakan XAMPP.</li>
+<li>Database menggunakan MySQL dengan satu tabel utama yaitu <em>galleries</em>.</li>
+<li>Format gambar yang didukung terbatas pada JPG, PNG, GIF, dan WEBP dengan ukuran maksimum 2 MB.</li>
+<li>Aplikasi tidak memiliki sistem autentikasi pengguna (login/register).</li>
+<li>Data destinasi wisata bersifat contoh (sample data) untuk keperluan demonstrasi.</li>
+</ol>
+</div>
+
+<!-- BAB II -->
+<div class="page-break">
+<h1>BAB II<br>LANDASAN TEORI</h1>
+
+<h2>2.1 Sistem Multimedia</h2>
+<p>Sistem multimedia adalah sistem yang menggabungkan berbagai media digital seperti teks, gambar, audio, video, dan animasi dalam satu platform interaktif. Dalam konteks web, sistem multimedia memungkinkan penyajian informasi yang lebih kaya dan engaging dibandingkan dengan media tunggal. Aplikasi JELAJAHI mengimplementasikan konsep multimedia melalui integrasi foto destinasi, teks deskriptif, animasi CSS/JavaScript, dan efek visual interaktif.</p>
+
+<h2>2.2 CodeIgniter 4</h2>
+<p>CodeIgniter 4 adalah framework PHP open-source yang ringan dan cepat untuk pengembangan aplikasi web. Framework ini mengikuti pola arsitektur MVC dan menyediakan berbagai fitur bawaan seperti routing, validasi form, manajemen database, serta keamanan bawaan (XSS filtering, CSRF protection). CodeIgniter 4 dipilih karena dokumentasinya yang lengkap, kurva pembelajaran yang rendah, serta performa yang optimal.</p>
+
+<h2>2.3 Arsitektur MVC</h2>
+<p>MVC (Model-View-Controller) adalah pola arsitektur perangkat lunak yang memisahkan aplikasi menjadi tiga komponen utama:</p>
+<ul>
+<li><strong>Model</strong> &mdash; Mengelola data dan logika bisnis. Pada aplikasi ini diwakili oleh <em>GalleryModel.php</em> yang menangani operasi database.</li>
+<li><strong>View</strong> &mdash; Menangani tampilan antarmuka pengguna. File-file view terletak di folder <em>app/Views/gallery/</em>.</li>
+<li><strong>Controller</strong> &mdash; Menjadi penghubung antara Model dan View, menangani request dan response. Diwakili oleh <em>Gallery.php</em>.</li>
+</ul>
+
+<h2>2.4 MySQL</h2>
+<p>MySQL adalah sistem manajemen basis data relasional (RDBMS) yang bersifat open-source. MySQL digunakan sebagai penyimpan data destinasi wisata dengan tabel <em>galleries</em> yang menyimpan informasi judul, deskripsi, kategori, lokasi, dan nama file gambar.</p>
+</div>
+
+<!-- BAB III -->
+<div class="page-break">
+<h1>BAB III<br>IMPLEMENTASI SISTEM</h1>
+
+<h2>3.1 Kebutuhan Sistem</h2>
+<h3>3.1.1 Kebutuhan Perangkat Lunak</h3>
+<table>
+<tr><th>No</th><th>Software</th><th>Versi</th><th>Keterangan</th></tr>
+<tr><td>1</td><td>XAMPP</td><td>8.1+</td><td>Web server (Apache + MySQL + PHP)</td></tr>
+<tr><td>2</td><td>PHP</td><td>8.1+</td><td>Bahasa pemrograman server-side</td></tr>
+<tr><td>3</td><td>MySQL</td><td>8.0+</td><td>Database management system</td></tr>
+<tr><td>4</td><td>CodeIgniter</td><td>4.6.5</td><td>PHP framework (MVC)</td></tr>
+<tr><td>5</td><td>Bootstrap</td><td>5.3.3</td><td>CSS framework (CDN)</td></tr>
+<tr><td>6</td><td>Browser</td><td>Modern</td><td>Chrome / Firefox / Edge</td></tr>
+</table>
+
+<h3>3.1.2 Kebutuhan Perangkat Keras</h3>
+<table>
+<tr><th>No</th><th>Komponen</th><th>Spesifikasi Minimum</th></tr>
+<tr><td>1</td><td>Processor</td><td>Intel Core i3 / AMD Ryzen 3</td></tr>
+<tr><td>2</td><td>RAM</td><td>4 GB</td></tr>
+<tr><td>3</td><td>Storage</td><td>500 MB (untuk aplikasi)</td></tr>
+<tr><td>4</td><td>Monitor</td><td>Resolusi 1366 x 768</td></tr>
+</table>
+
+<h2>3.2 Struktur Database</h2>
+<p>Aplikasi menggunakan database <strong>db_sismul</strong> dengan satu tabel utama:</p>
+<h3>Tabel: galleries</h3>
+<table>
+<tr><th>Kolom</th><th>Tipe Data</th><th>Keterangan</th></tr>
+<tr><td>id</td><td>INT(11) AUTO_INCREMENT</td><td>Primary Key</td></tr>
+<tr><td>judul</td><td>VARCHAR(255)</td><td>Nama destinasi wisata</td></tr>
+<tr><td>deskripsi</td><td>TEXT</td><td>Deskripsi destinasi</td></tr>
+<tr><td>kategori</td><td>VARCHAR(100)</td><td>Kategori wisata</td></tr>
+<tr><td>fotografer</td><td>VARCHAR(100)</td><td>Lokasi / Provinsi</td></tr>
+<tr><td>gambar</td><td>VARCHAR(255)</td><td>Nama file / URL gambar</td></tr>
+<tr><td>created_at</td><td>DATETIME</td><td>Waktu data dibuat</td></tr>
+<tr><td>updated_at</td><td>DATETIME</td><td>Waktu data diperbarui</td></tr>
+</table>
+
+<h2>3.3 Fitur Aplikasi</h2>
+<table>
+<tr><th>No</th><th>Fitur</th><th>Deskripsi</th></tr>
+<tr><td>1</td><td>Halaman Utama (Index)</td><td>Menampilkan katalog destinasi wisata dengan section Karya Unggulan dan grid card</td></tr>
+<tr><td>2</td><td>Tambah Destinasi (Create)</td><td>Form input data destinasi baru dengan upload gambar, drag &amp; drop, dan preview</td></tr>
+<tr><td>3</td><td>Detail Destinasi (Show)</td><td>Halaman detail dengan foto besar, deskripsi lengkap, info lokasi, dan destinasi serupa</td></tr>
+<tr><td>4</td><td>Edit Destinasi (Update)</td><td>Form edit data dan penggantian gambar dengan preview gambar lama dan baru</td></tr>
+<tr><td>5</td><td>Hapus Destinasi (Delete)</td><td>Konfirmasi hapus data beserta file gambar fisik dari server</td></tr>
+<tr><td>6</td><td>Karya Unggulan</td><td>Section banner 3 destinasi teratas dengan overlay gradient dan hover effect</td></tr>
+<tr><td>7</td><td>Validasi Form</td><td>Validasi server-side dan client-side untuk semua field input</td></tr>
+<tr><td>8</td><td>Efek Visual</td><td>Dark mode, particle background, 3D tilt cards, scroll reveal, animasi loading</td></tr>
+</table>
+
+<h2>3.4 Struktur File Proyek</h2>
+<table>
+<tr><th>File / Folder</th><th>Fungsi</th></tr>
+<tr><td>app/Controllers/Gallery.php</td><td>Controller utama — logika CRUD</td></tr>
+<tr><td>app/Models/GalleryModel.php</td><td>Model — operasi database &amp; validasi</td></tr>
+<tr><td>app/Views/gallery/index.php</td><td>View halaman utama katalog</td></tr>
+<tr><td>app/Views/gallery/show.php</td><td>View halaman detail destinasi</td></tr>
+<tr><td>app/Views/gallery/create.php</td><td>View form tambah destinasi</td></tr>
+<tr><td>app/Views/gallery/edit.php</td><td>View form edit destinasi</td></tr>
+<tr><td>app/Config/Routes.php</td><td>Konfigurasi routing URL</td></tr>
+<tr><td>public/uploads/</td><td>Folder penyimpanan file gambar</td></tr>
+<tr><td>database/db_sismul.sql</td><td>File SQL schema &amp; sample data</td></tr>
+</table>
+</div>
+
+<!-- BAB IV -->
+<div class="page-break">
+<h1>BAB IV<br>PENGUJIAN</h1>
+
+<h2>4.1 Pengujian Fungsional</h2>
+<table>
+<tr><th>No</th><th>Skenario Pengujian</th><th>Hasil yang Diharapkan</th><th>Status</th></tr>
+<tr><td>1</td><td>Mengakses halaman utama</td><td>Menampilkan Karya Unggulan dan grid 10 destinasi</td><td>&#10004; Berhasil</td></tr>
+<tr><td>2</td><td>Klik card destinasi</td><td>Navigasi ke halaman detail dengan deskripsi lengkap</td><td>&#10004; Berhasil</td></tr>
+<tr><td>3</td><td>Tambah destinasi baru dengan gambar valid</td><td>Data tersimpan, gambar terupload, redirect ke index</td><td>&#10004; Berhasil</td></tr>
+<tr><td>4</td><td>Tambah destinasi tanpa mengisi field wajib</td><td>Menampilkan pesan error validasi</td><td>&#10004; Berhasil</td></tr>
+<tr><td>5</td><td>Upload gambar lebih dari 2 MB</td><td>Menampilkan pesan error ukuran file</td><td>&#10004; Berhasil</td></tr>
+<tr><td>6</td><td>Upload file non-gambar (.pdf, .exe)</td><td>Menampilkan pesan error format file</td><td>&#10004; Berhasil</td></tr>
+<tr><td>7</td><td>Edit data destinasi tanpa mengganti gambar</td><td>Data terupdate, gambar lama tetap tersimpan</td><td>&#10004; Berhasil</td></tr>
+<tr><td>8</td><td>Edit data dan mengganti gambar</td><td>Gambar lama dihapus, gambar baru tersimpan</td><td>&#10004; Berhasil</td></tr>
+<tr><td>9</td><td>Hapus destinasi (konfirmasi &ldquo;OK&rdquo;)</td><td>Data &amp; file gambar terhapus dari server</td><td>&#10004; Berhasil</td></tr>
+<tr><td>10</td><td>Hapus destinasi (konfirmasi &ldquo;Batal&rdquo;)</td><td>Data tetap, tidak ada perubahan</td><td>&#10004; Berhasil</td></tr>
+<tr><td>11</td><td>Halaman detail menampilkan destinasi serupa</td><td>Menampilkan max 3 destinasi dengan kategori sama</td><td>&#10004; Berhasil</td></tr>
+<tr><td>12</td><td>Drag &amp; drop gambar ke area upload</td><td>Preview gambar muncul otomatis</td><td>&#10004; Berhasil</td></tr>
+</table>
+
+<h2>4.2 Pengujian Tampilan</h2>
+<table>
+<tr><th>No</th><th>Aspek</th><th>Keterangan</th><th>Status</th></tr>
+<tr><td>1</td><td>Responsive Design</td><td>Tampilan menyesuaikan ukuran layar</td><td>&#10004; Berhasil</td></tr>
+<tr><td>2</td><td>Dark Mode Theme</td><td>Warna gelap dengan aksen emerald (#10b981)</td><td>&#10004; Berhasil</td></tr>
+<tr><td>3</td><td>Particle Background</td><td>Animasi partikel berjalan lancar</td><td>&#10004; Berhasil</td></tr>
+<tr><td>4</td><td>3D Card Hover Effect</td><td>Efek tilt dan shadow pada kartu</td><td>&#10004; Berhasil</td></tr>
+<tr><td>5</td><td>Scroll Reveal Animation</td><td>Elemen muncul saat di-scroll</td><td>&#10004; Berhasil</td></tr>
+</table>
+</div>
+
+<!-- BAB V -->
+<div class="page-break">
+<h1>BAB V<br>KESIMPULAN DAN SARAN</h1>
+
+<h2>5.1 Kesimpulan</h2>
+<p>Berdasarkan hasil perancangan, implementasi, dan pengujian yang telah dilakukan, dapat diambil kesimpulan sebagai berikut:</p>
+<ol>
+<li>Aplikasi <strong>JELAJAHI</strong> berhasil dikembangkan sebagai sistem katalog destinasi wisata Indonesia berbasis web yang menerapkan operasi CRUD secara lengkap dan fungsional menggunakan framework CodeIgniter 4 dengan arsitektur MVC.</li>
+<li>Integrasi elemen multimedia telah berhasil diimplementasikan melalui fitur upload gambar destinasi dengan validasi tipe dan ukuran file, preview gambar real-time, serta mekanisme drag and drop yang meningkatkan pengalaman pengguna.</li>
+<li>Antarmuka pengguna yang dibangun telah memenuhi prinsip desain modern dengan penggunaan tema gelap (dark mode), efek visual 3D, animasi partikel, scroll reveal, dan transisi halus yang menciptakan pengalaman interaktif yang menarik.</li>
+<li>Pengelolaan file fisik gambar telah ditangani dengan baik, termasuk penyimpanan file saat upload, penggantian otomatis saat edit, dan penghapusan file saat data dihapus dari database, sehingga tidak terjadi penumpukan file yang tidak terpakai.</li>
+<li>Seluruh fitur aplikasi telah diuji dan berfungsi sesuai dengan yang diharapkan, meliputi CRUD data, validasi form, manajemen gambar, halaman detail, serta tampilan responsif di berbagai ukuran layar.</li>
+</ol>
+
+<h2>5.2 Saran</h2>
+<p class="no-indent">Untuk pengembangan lebih lanjut, berikut beberapa saran yang dapat dipertimbangkan:</p>
+<ol>
+<li>Menambahkan sistem autentikasi (login dan register) untuk membatasi akses pengelolaan data hanya kepada administrator.</li>
+<li>Mengintegrasikan Google Maps API untuk menampilkan lokasi destinasi wisata secara interaktif pada peta.</li>
+<li>Menambahkan fitur pencarian dan filter berdasarkan kategori, lokasi, atau kata kunci.</li>
+<li>Mengimplementasikan fitur rating dan review dari pengunjung untuk setiap destinasi.</li>
+<li>Melakukan deployment ke server hosting agar aplikasi dapat diakses secara online.</li>
+<li>Menambahkan dukungan multimedia lanjutan seperti video dan virtual tour 360&deg;.</li>
+</ol>
+</div>
+
+<!-- DAFTAR PUSTAKA -->
+<div class="page-break">
+<h1>DAFTAR PUSTAKA</h1>
+<p class="no-indent" style="margin-bottom:16pt;text-indent:0">CodeIgniter Foundation. (2025). <em>CodeIgniter 4 User Guide</em>. https://codeigniter.com/user_guide/</p>
+<p class="no-indent" style="margin-bottom:16pt;text-indent:0">Bootstrap Team. (2025). <em>Bootstrap 5 Documentation</em>. https://getbootstrap.com/docs/5.3/</p>
+<p class="no-indent" style="margin-bottom:16pt;text-indent:0">Kementerian Pariwisata dan Ekonomi Kreatif RI. (2025). <em>Wonderful Indonesia &mdash; Destinasi Wisata</em>. https://www.indonesia.travel/</p>
+<p class="no-indent" style="margin-bottom:16pt;text-indent:0">Mozilla Developer Network. (2025). <em>Web Technologies Documentation</em>. https://developer.mozilla.org/</p>
+<p class="no-indent" style="margin-bottom:16pt;text-indent:0">PHP Group. (2025). <em>PHP 8.1 Documentation</em>. https://www.php.net/docs.php</p>
+<p class="no-indent" style="margin-bottom:16pt;text-indent:0">Oracle Corporation. (2025). <em>MySQL 8.0 Reference Manual</em>. https://dev.mysql.com/doc/refman/8.0/en/</p>
+</div>
+
+<div class="footer">
+<p style="text-indent:0">Manual Book &mdash; Aplikasi JELAJAHI &mdash; Sistem Multimedia &mdash; Universitas Gunadarma 2025/2026</p>
+</div>
+
+<!-- TOMBOL CETAK DOCX -->
+<button id="btnDocx" onclick="exportDocx()" style="
+  position:fixed;bottom:30px;right:30px;z-index:9999;
+  background:linear-gradient(135deg,#10b981,#059669);color:#fff;
+  border:none;border-radius:12px;padding:14px 28px;
+  font-size:14pt;font-weight:bold;cursor:pointer;
+  box-shadow:0 4px 20px rgba(16,185,129,.4);
+  transition:all .3s ease;display:flex;align-items:center;gap:8px;
+">
+  <span style="font-size:18pt">&#128196;</span> Cetak DOCX
+</button>
+
+<style>
+  #btnDocx:hover{transform:translateY(-2px);box-shadow:0 6px 28px rgba(16,185,129,.6)}
+  @media print{#btnDocx{display:none!important}}
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.min.js"></script>
+<script src="export_docx.js"></script>
+
+</body>
+</html>

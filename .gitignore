@@ -1,0 +1,41 @@
+# ===== CodeIgniter 4 =====
+travel/vendor/
+travel/writable/logs/*
+travel/writable/cache/*
+travel/writable/session/*
+travel/writable/debugbar/*
+travel/writable/uploads/*
+!travel/writable/.gitkeep
+
+# ===== Environment =====
+.env
+travel/.env
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== Uploads (sample images) =====
+travel/public/uploads/*
+!travel/public/uploads/.gitkeep
+
+# ===== Generated files =====
+MANUAL_BOOK_JELAJAHI.docx
+MANUAL_BOOK.md
+
+# ===== Sessions =====
+travel/public/null/
+
+# ===== Misc =====
+*.log
+*.bak
+*.tmp
+{app/
