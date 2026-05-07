@@ -319,6 +319,6 @@ Program Studi Sistem Informasi, **Universitas Gunadarma** — TA 2025/2026
 
 ---
 
-**Made with ❤️ and ☕ for Sistem Multimedia**
+**Silfi Ardila Putri**
 
 </div>
